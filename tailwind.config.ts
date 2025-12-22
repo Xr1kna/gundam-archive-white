@@ -15,6 +15,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Orbitron', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -55,7 +56,18 @@ export default {
           red: "hsl(var(--gundam-red))",
           blue: "hsl(var(--gundam-blue))",
         },
+        cyan: {
+          DEFAULT: "hsl(var(--cyan))",
+          glow: "hsl(var(--cyan-glow))",
+        },
+        neon: {
+          red: "hsl(var(--neon-red))",
+          "red-glow": "hsl(var(--neon-red-glow))",
+        },
+        steel: "hsl(var(--steel))",
+        gunmetal: "hsl(var(--gunmetal))",
         charcoal: "hsl(var(--charcoal))",
+        titanium: "hsl(var(--titanium))",
         "light-grey": "hsl(var(--light-grey))",
       },
       borderRadius: {
@@ -67,6 +79,13 @@ export default {
         subtle: "var(--shadow-subtle)",
         card: "var(--shadow-card)",
         hover: "var(--shadow-hover)",
+        "glow-cyan": "var(--shadow-glow-cyan)",
+        "glow-red": "var(--shadow-glow-red)",
+      },
+      backgroundImage: {
+        "gradient-tech": "var(--gradient-tech)",
+        "gradient-hero": "var(--gradient-hero)",
+        "gradient-card": "var(--gradient-card)",
       },
       keyframes: {
         "accordion-down": {
@@ -77,10 +96,20 @@ export default {
           from: { height: "var(--radix-accordion-content-height)" },
           to: { height: "0" },
         },
+        "float": {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-15px)" },
+        },
+        "pulse-glow": {
+          "0%, 100%": { boxShadow: "0 0 20px -5px hsl(var(--cyan) / 0.4)" },
+          "50%": { boxShadow: "0 0 40px -5px hsl(var(--cyan) / 0.6)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "float": "float 4s ease-in-out infinite",
+        "pulse-glow": "pulse-glow 3s ease-in-out infinite",
       },
     },
   },
